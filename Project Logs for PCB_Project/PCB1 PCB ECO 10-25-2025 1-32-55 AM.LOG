@@ -1,0 +1,6 @@
+Change Component Designator: OldDesignator=JP1 NewDesignator=JP1_IN-
+Change Component Designator: OldDesignator=JP2 NewDesignator=JP2_OUT+
+Change Component Designator: OldDesignator=JP3 NewDesignator=JP3_IN+
+Change Component Designator: OldDesignator=JP4 NewDesignator=JP4_OUT-
+Added Member To Class: ClassName=Sheet1 Member=Component JP1_IN- JP2
+Added Member To Class: ClassName=Sheet1 Member=Component JP4_OUT- JP2

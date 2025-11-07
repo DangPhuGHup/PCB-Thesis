@@ -1,0 +1,11 @@
+Added Component: Designator=JP?(CON4)
+Add component (AddParameter): Name = "Value"; Value = "Connector 4"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetC?_1 Pin=C?-1
+Added Pin To Net: NetName=NetC?_1 Pin=JP4_OUT--1
+Added Pin To Net: NetName=NetC?_1 Pin=U?-29
+Added Net: Name=NetC?_1
+Added Pin To Net: NetName=NetC?_2 Pin=C?-2
+Added Pin To Net: NetName=NetC?_2 Pin=JP2_OUT+-1
+Added Pin To Net: NetName=NetC?_2 Pin=U?-30
+Added Net: Name=NetC?_2
+Added Member To Class: ClassName=Sheet1 Member=Component JP? JP4

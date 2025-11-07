@@ -1,0 +1,4 @@
+Added Member To Class: ClassName=Sheet1 Member=Component JP1_IN- JP2
+Added Member To Class: ClassName=Sheet1 Member=Component JP2_OUT+ JP2
+Added Member To Class: ClassName=Sheet1 Member=Component JP3_IN+ JP2
+Added Member To Class: ClassName=Sheet1 Member=Component JP4_OUT- JP2

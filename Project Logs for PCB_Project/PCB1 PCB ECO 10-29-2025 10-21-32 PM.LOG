@@ -1,0 +1,4 @@
+Added Component: Designator=C?(SM-CAP-0805)
+Add component (AddParameter): Name = "Designed by"; Value = "VanDungEvn"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0,1uF/300V"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Sheet1 Member=Component C? 104

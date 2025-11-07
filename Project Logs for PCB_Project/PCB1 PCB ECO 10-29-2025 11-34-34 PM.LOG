@@ -1,0 +1,6 @@
+Change Component Designator: OldDesignator=J? NewDesignator=J10
+Change Net Name : Old Net Name=NetJ?_2 New Net Name=NetJ10_2
+Added Pin To Net: NetName=NetJ10_1 Pin=J10-1
+Added Pin To Net: NetName=NetJ10_1 Pin=U?-6
+Added Net: Name=NetJ10_1
+Added Member To Class: ClassName=Sheet1 Member=Component J10 4328
