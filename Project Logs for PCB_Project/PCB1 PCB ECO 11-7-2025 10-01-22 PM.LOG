@@ -1,0 +1,4 @@
+Added Component: Designator=JP8(CON8)
+Add component (AddParameter): Name = "Value"; Value = "Connector 8"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetC?_2 Pin=JP8-1
+Added Member To Class: ClassName=Sheet1 Member=Component JP8

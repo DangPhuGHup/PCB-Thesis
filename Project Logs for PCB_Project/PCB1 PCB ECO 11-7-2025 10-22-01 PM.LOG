@@ -1,0 +1,17 @@
+Added Pin To Net: NetName=NetC?_1 Pin=JP8-2
+Added Pin To Net: NetName=NetC?_2 Pin=JP8-8
+Added Pin To Net: NetName=NetJP8_3 Pin=JP8-3
+Added Pin To Net: NetName=NetJP8_3 Pin=U?-8
+Added Net: Name=NetJP8_3
+Added Pin To Net: NetName=NetJP8_4 Pin=JP8-4
+Added Pin To Net: NetName=NetJP8_4 Pin=U?-11
+Added Net: Name=NetJP8_4
+Added Pin To Net: NetName=NetJP8_5 Pin=JP8-5
+Added Pin To Net: NetName=NetJP8_5 Pin=U?-10
+Added Net: Name=NetJP8_5
+Added Pin To Net: NetName=NetJP8_6 Pin=JP8-6
+Added Pin To Net: NetName=NetJP8_6 Pin=U?-15
+Added Net: Name=NetJP8_6
+Added Pin To Net: NetName=NetJP8_7 Pin=JP8-7
+Added Pin To Net: NetName=NetJP8_7 Pin=U?-9
+Added Net: Name=NetJP8_7

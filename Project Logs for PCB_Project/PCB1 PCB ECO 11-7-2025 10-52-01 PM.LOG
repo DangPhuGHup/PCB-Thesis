@@ -1,0 +1,14 @@
+Removed Pin From Net: NetName=NetC?_1 Pin=JP8-2
+Removed Pin From Net: NetName=NetJP8_3 Pin=U?-8
+Removed Pin From Net: NetName=NetJP8_5 Pin=U?-10
+Removed Pin From Net: NetName=NetJP8_4 Pin=U?-11
+Removed Pin From Net: NetName=NetJP8_6 Pin=U?-15
+Added Pin To Net: NetName=NetC?_1 Pin=JP8-7
+Added Pin To Net: NetName=NetJP8_6 Pin=U?-8
+Added Pin To Net: NetName=NetJP8_3 Pin=U?-14
+Added Pin To Net: NetName=NetJP8_4 Pin=U?-19
+Added Pin To Net: NetName=NetJP8_5 Pin=U?-21
+Added Pin To Net: NetName=NetJP8_2 Pin=JP8-2
+Added Pin To Net: NetName=NetJP8_2 Pin=U?-9
+Added Net: Name=NetJP8_2
+Added Member To Class: ClassName=Sheet1 Member=Component U? ESP32-DEVKIT-V1

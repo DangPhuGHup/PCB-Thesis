@@ -1,0 +1,3 @@
+Change Component Designator: OldDesignator=JP2_OUT- NewDesignator=JP2_OUT+
+Change Component Designator: OldDesignator=JP4_OUT+ NewDesignator=JP4_OUT-
+Added Pin To Net: NetName=NetC?_2 Pin=JP8-1
